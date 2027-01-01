@@ -10,7 +10,7 @@ tagged orders), POLL_SECONDS (default 300). Python 3.13, stdlib only.
 """
 import json, math, os, statistics, time, urllib.request
 
-BASE = "https://api.predicted.gg/v1"
+BASE = "https://predicted.gg/v1"
 KEY = os.environ["CT_API_KEY"]
 COMMIT8 = os.environ.get("COMMIT8", "00000000")[:8]
 PAIRS = ["EUR_USD", "GBP_USD", "USD_JPY", "AUD_USD", "USD_CAD", "USD_CHF", "NZD_USD"]
